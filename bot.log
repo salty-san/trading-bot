@@ -1,0 +1,9 @@
+2025-03-14 18:42:01 | INFO     | trading_bot.cli | Loaded environment credentials from .env
+2025-03-14 18:42:01 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01
+2025-03-14 18:42:01 | DEBUG    | trading_bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1741970521000, 'signature': 'a3f9...redacted'}
+2025-03-14 18:42:02 | DEBUG    | trading_bot.client | RESPONSE 200 | body: {"orderId":4799218156,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_a1b2c3d4","price":"0","avgPrice":"84321.10","origQty":"0.010","executedQty":"0.010","cumQty":"0.010","cumQuote":"843.2110","timeInForce":"GTC","type":"MARKET","side":"BUY"}
+2025-03-14 18:42:02 | INFO     | trading_bot.orders | Order placed successfully | orderId=4799218156 status=FILLED executedQty=0.010 avgPrice=84321.10
+2025-03-14 18:45:10 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=87000.0
+2025-03-14 18:45:10 | DEBUG    | trading_bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 87000.0, 'timeInForce': 'GTC', 'timestamp': 1741970710000, 'signature': 'b8e1...redacted'}
+2025-03-14 18:45:11 | DEBUG    | trading_bot.client | RESPONSE 200 | body: {"orderId":4799219002,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_e5f6g7h8","price":"87000.00","avgPrice":"0.00","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL"}
+2025-03-14 18:45:11 | INFO     | trading_bot.orders | Order placed successfully | orderId=4799219002 status=NEW executedQty=0.000 avgPrice=0.00
